@@ -1,0 +1,21 @@
+%PDF-1.4
+1 0 obj <</Type /Catalog /Pages 2 0 R>> endobj
+2 0 obj <</Type /Pages /Kids [3 0 R] /Count 1>> endobj
+3 0 obj <</Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources <</Font <</F1 4 0 R>>>> /Contents 5 0 R>> endobj
+4 0 obj <</Type /Font /Subtype /Type1 /BaseFont /Helvetica>> endobj
+5 0 obj <</Length 717>> stream
+BT /F1 12 Tf 50 750 Td 15 TL (David Miller) ' (david.miller@datasystems.com | \(555\) 444-3322 | Seattle, WA) ' (Experience) ' (Machine Learning Engineer | Apex Data \(2020 - 2024\)) ' (- Designed deep learning computer vision pipelines using PyTorch and Python, reducing training time by 40%.) ' (- Deployed scalable FastAPI prediction microservices on AWS and Docker serving 2M users.) ' (- Spearheaded data preprocessing workflows saving ,000 annually.) ' (Skills) ' (Python, PyTorch, Machine Learning, Docker, AWS, FastAPI, SQL, Git, Linux) ' (Education) ' (M.S. in Computer Science, University of Washington) ' (Projects) ' (Real-time Video Analytics: Scaled distributed inference engine with 15ms latency.) ' ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000056 00000 n 
+0000000111 00000 n 
+0000000238 00000 n 
+0000000311 00000 n 
+trailer <</Size 6 /Root 1 0 R>>
+startxref
+1063
+%%EOF
